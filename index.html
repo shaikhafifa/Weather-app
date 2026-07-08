@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="weather-card">
+
+        <h1>🌤 Weather App</h1>
+
+        <div class="search-box">
+
+            <input type="text"
+            id="city"
+            placeholder="Enter city name">
+
+            <button onclick="getWeather()">
+                Search
+            </button>
+
+        </div>
+
+        <div class="weather" id="weather">
+
+            <div id="icon" style="font-size:90px;">☀️</div>
+
+            <h2 id="temp">--°C</h2>
+
+            <h3 id="cityName">City Name</h3>
+
+            <p id="description">Weather Description</p>
+
+            <div class="details">
+
+                <div class="box">
+
+                    <h4>💧 Humidity</h4>
+
+                    <p id="humidity">--%</p>
+
+                </div>
+
+                <div class="box">
+
+                    <h4>💨 Wind</h4>
+
+                    <p id="wind">-- km/h</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
